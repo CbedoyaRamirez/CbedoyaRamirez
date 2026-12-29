@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Carlos A. Bedoya Ramírez — Ingeniero de Sistemas · Desarrollador Fullstack Senior">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="55%" stop-color="#1a1b4b"/>
+      <stop offset="100%" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7aa2f7">
+        <animate attributeName="stop-color" values="#7aa2f7;#bb9af7;#2ac3de;#7aa2f7" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#bb9af7">
+        <animate attributeName="stop-color" values="#bb9af7;#2ac3de;#7aa2f7;#bb9af7" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2ac3de" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#2ac3de" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/>
+    </pattern>
+    <clipPath id="type">
+      <rect x="0" y="0" width="0" height="300">
+        <animate attributeName="width" values="0;1200;1200" keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <style>
+      .name{font:800 56px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:-1px}
+      .role{font:600 24px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#c0caf5}
+      .code{font:500 18px 'Cascadia Code',Consolas,'Fira Code',monospace;fill:#9ece6a}
+      .tag{font:600 14px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#a9b1d6;letter-spacing:2px}
+      .float1{animation:f1 9s ease-in-out infinite}
+      .float2{animation:f2 11s ease-in-out infinite}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes f1{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,20px)}}
+      @keyframes f2{0%,100%{transform:translate(0,0)}50%{transform:translate(50px,-15px)}}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <g class="float1"><circle cx="1010" cy="70" r="190" fill="url(#glow1)"/></g>
+  <g class="float2"><circle cx="160" cy="260" r="170" fill="url(#glow2)"/></g>
+
+  <!-- decorative code brackets -->
+  <text x="1050" y="205" font-family="Consolas,monospace" font-size="150" font-weight="700" fill="#7aa2f7" fill-opacity=".12">&lt;/&gt;</text>
+
+  <text x="70" y="62" class="tag">BOGOTÁ, COLOMBIA · 19+ AÑOS CONSTRUYENDO SOFTWARE</text>
+  <text x="70" y="135" class="name" fill="url(#txt)">Carlos A. Bedoya Ramírez</text>
+  <text x="70" y="178" class="role">Ingeniero de Sistemas · Desarrollador Fullstack Senior</text>
+
+  <g clip-path="url(#type)">
+    <text x="70" y="232" class="code">&gt; Angular · React · Next.js · Flutter · Java · C#/.NET · Python · AWS · IA</text>
+  </g>
+  <rect x="70" y="240" width="12" height="3" fill="#9ece6a" class="cursor"/>
+
+  <rect x="0" y="292" width="1200" height="8" fill="url(#txt)" opacity=".85"/>
+</svg>
